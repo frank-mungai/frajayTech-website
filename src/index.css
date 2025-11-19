@@ -1,0 +1,21 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair:ital,opsz,wdth,wght@0,5..1200,87.5..112.5,300..900;1,5..1200,87.5..112.5,300..900&family=Roboto:ital,wdth,wght@0,75..100,100..900;1,75..100,100..900&display=swap'); @import "tailwindcss";
+@theme {
+  /* Responsive breakpoints */
+  --breakpoint-*: initial;
+  --breakpoint-sm: 480px;
+  --breakpoint-md: 768px;
+  --breakpoint-lg: 976px;
+  --breakpoint-xl: 1240px;
+
+  /* Brand colors */
+  --color-primary: #ff8901;
+  --color-secondary: #fb923c;
+  --color-charc: #9B5DE5;
+
+  /* Font family */
+  --font-f: "Playfair Display", "serif";
+
+  /* Drop shadow variable */
+  --drop-shadow: drop-shadow(-6px 8px 15px rgba(0, 0, 0, 0.2));
+}
